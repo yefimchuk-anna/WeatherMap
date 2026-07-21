@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Map Ukraine</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Weather Map Ukraine</h1>
+    </header>
+
+    <main class="container">
+    
+        <section class="map-section">
+    
+            <div id="map"></div>
+    
+        </section>
+    
+        <aside class="info-panel">
+    
+            <p class="subtitle">
+                Натисніть на будь-яке місто на карті.
+            </p>
+    
+            <div id="weather-info">
+    
+                <h3>📍 Оберіть місто</h3>
+    
+                <p>
+                    Тут з'явиться поточна погода та прогноз на 7 днів.
+                </p>
+    
+            </div>
+    
+        </aside>
+    
+    </main>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="{{ url_for('static', filename='js/cities.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/weather.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>
